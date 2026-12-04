@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#f8f6f3" name="theme-color"/>
+  <meta content="Marjan Qureshi &mdash; Computer Science student and creative developer." name="description"/>
+  <title>
+   Marjan Qureshi &mdash; Creative Developer
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+  <div id="progress">
+  </div>
+  <div id="loader">
+   <div>
+    <div class="loader-name">
+     Marjan Qureshi.
+    </div>
+    <div class="loader-bar">
+    </div>
+    <p style="text-align:center;font-size:9px;letter-spacing:2px;color:#8e79b8">
+     CREATING SOMETHING BEAUTIFUL
+    </p>
+   </div>
+  </div>
+  <canvas id="particles">
+  </canvas>
+  <div class="site">
+   <header class="site-header" id="siteHeader">
+    <nav class="signature-nav" aria-label="Main navigation">
+     <a class="signature-brand" href="#home" aria-label="Marjan Qureshi home">
+      <span class="signature-symbol" aria-hidden="true">
+       <svg viewBox="0 0 72 72" role="img">
+        <defs>
+         <linearGradient id="mqStroke" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#b6a1cb"/>
+          <stop offset="1" stop-color="#806b9c"/>
+         </linearGradient>
+         <linearGradient id="mqFill" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fffefa"/>
+          <stop offset="1" stop-color="#eee7f4"/>
+         </linearGradient>
+        </defs>
+        <circle cx="36" cy="36" r="32" fill="url(#mqFill)" stroke="url(#mqStroke)" stroke-width="1.2"/>
+        <circle cx="36" cy="36" r="27.5" fill="none" stroke="#cbbbd9" stroke-width=".7"/>
+        <path d="M13 25 C19 11 35 7 47 13 C58 18 64 29 61 41" fill="none" stroke="#b69dca" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M15 48 C22 61 39 66 52 57" fill="none" stroke="#b69dca" stroke-width="1.1" stroke-linecap="round"/>
+        <path d="M17 43V27h3.1l8.2 10.8L36.5 27h3.1v16h-3.4V32.4l-7.8 10-7.8-10V43Z" fill="#665187"/>
+        <path d="M47.1 43.3c-2.7 0-4.8-.8-6.5-2.4l2-2.5c1.3 1.1 2.8 1.7 4.5 1.7 1.6 0 2.5-.6 2.5-1.6 0-.9-.7-1.4-2.9-2-3.6-1-5.3-2.4-5.3-5.1 0-3 2.4-5 5.9-5 2.2 0 4.2.7 5.8 2l-2 2.6c-1.2-.9-2.4-1.4-3.8-1.4-1.4 0-2.2.5-2.2 1.4s.7 1.4 3 2.1c3.6 1 5.2 2.5 5.2 5.1 0 3.1-2.4 5.1-6.2 5.1Z" fill="#9a82b2"/>
+        <circle cx="57" cy="16" r="2" fill="#c7ae8b"/>
+        <path d="M12 55l2.3 1.1L15 59l1.1-2.9 2.8-1.1-2.8-1.1L15 51l-.7 2.9Z" fill="#c7ae8b"/>
+       </svg>
+      </span>
+      <span class="signature-wordmark">
+       <strong>Marjan <em>Qureshi</em></strong>
+       <small>COMPUTER SCIENCE <b>·</b> CREATIVE DEVELOPER</small>
+      </span>
+     </a>
+     <button aria-label="Open menu" aria-expanded="false" aria-controls="navLinks" class="signature-menu" id="menu" type="button">
+      <span></span><span></span>
+     </button>
+     <div class="signature-panel" id="navLinks">
+      <div class="signature-links">
+       <a class="signature-link active" href="#home">Home</a>
+       <a class="signature-link" href="#about">About</a>
+       <a class="signature-link" href="#skills">Expertise</a>
+       <a class="signature-link" href="#work">Projects</a>
+       <a class="signature-link" href="#journey">Journey</a>
+      </div>
+      <div class="signature-actions">
+       <a class="signature-cta" href="#contact">Let’s connect <span>↗</span></a>
+       <button aria-label="Switch to night mode" class="theme-toggle" id="themeToggle" title="Switch theme" type="button">☾</button>
+      </div>
+     </div>
+    </nav>
+   </header>
+   <main>
+    <section class="hero" id="home">
+     <div class="container hero-grid">
+      <div class="reveal">
+       <div class="kicker">
+        <span class="dot">
+        </span>
+        COMPUTER SCIENCE &middot; CREATIVE DEVELOPMENT
+       </div>
+       <h1>
+        Marjan
+        <em>
+         Qureshi.
+        </em>
+       </h1>
+       <p class="hero-copy">
+        I explore the intersection of technology, creativity and design &mdash; building thoughtful digital experiences with curiosity, purpose and a passion for continuous learning.
+       </p>
+       <div class="actions">
+        <a class="btn" href="#work">
+         Explore my work
+         <span>
+          &nearrow;
+         </span>
+        </a>
+        <a class="underlink" href="#about">
+         Discover my story
+        </a>
+       </div>
+       <div class="hero-note">
+        DESIGN MINDED &middot; TECHNOLOGY DRIVEN
+       </div>
+      </div>
+      <div class="visual reveal delay">
+       <div aria-label="Decorative floating lavender butterfly" class="butterfly-art" id="orb">
+        <div class="butterfly-glow">
+        </div>
+        <div class="butterfly">
+         <div class="wing wing-left">
+         </div>
+         <div class="wing wing-right">
+         </div>
+         <div class="wing wing-lower wing-left">
+         </div>
+         <div class="wing wing-lower wing-right">
+         </div>
+         <div class="butterfly-body">
+         </div>
+         <div class="butterfly-dots">
+         </div>
+        </div>
+        <span class="butterfly-spark one">
+        </span>
+        <span class="butterfly-spark two">
+        </span>
+        <span class="butterfly-spark three">
+        </span>
+       </div>
+       <div class="float-tag tag-a">
+        CREATIVE THINKING ✳
+       </div>
+       <div class="float-tag tag-b">
+        DIGITAL CRAFT &middot; 01
+       </div>
+       <div class="visual-caption">
+        A little creativity goes a long way.
+       </div>
+      </div>
+     </div>
+    </section>
+    <div class="marquee">
+     <div class="marquee-track">
+      <span>
+       Creative Development
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Thoughtful Design
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Technology &amp; Innovation
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Continuous Learning
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Creative Development
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Thoughtful Design
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Technology &amp; Innovation
+       <b>
+        ✳
+       </b>
+      </span>
+      <span>
+       Continuous Learning
+       <b>
+        ✳
+       </b>
+      </span>
+     </div>
+    </div>
+    <section class="section" id="about">
+     <div class="container about-grid">
+      <div class="reveal">
+       <div class="eyebrow">
+        A LITTLE ABOUT ME
+       </div>
+       <div class="index">
+        01
+       </div>
+       <h2 class="heading">
+        Beyond the
+        <br/>
+        <em>
+         ordinary.
+        </em>
+       </h2>
+      </div>
+      <div class="about-card reveal delay">
+       <p>
+        
+
+Hello! I’m Marjan Qureshi, a Computer Science student at the University of the People and an aspiring Front-End Developer with a passion for technology, programming, and creative design.
+
+My journey combines web development, programming, and digital creativity. I enjoy exploring new technologies, solving problems, and transforming ideas into meaningful digital experiences.
+
+I am continuously developing my skills in HTML, CSS, JavaScript, Python, Bootstrap, and React.js. I also explore creative tools such as Figma and Framer, along with Git and GitHub for version control and project collaboration.
+
+I believe great digital experiences should be both visually appealing and functionally effective. I am always eager to learn, experiment, take on new challenges, and grow as a developer.
+
+My goal is to create modern, responsive, and user-friendly digital experiences while continuously growing as a developer.
+       </p>
+       <div class="signature">
+        Marjan Qureshi.
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section skills" id="skills">
+     <div class="container">
+      <div class="reveal">
+       <div class="eyebrow">
+        MY TOOLKIT
+       </div>
+       <h2 class="heading">
+        Skills &amp;
+        <br/>
+        <em>
+         expertise.
+        </em>
+       </h2>
+       <p class="desc">
+        A growing collection of technologies and creative tools that help me bring ideas to life.
+       </p>
+      </div>
+      <div class="skills-grid">
+       <div class="skill reveal">
+        <small>
+         01 / MARKUP
+        </small>
+        <h3>
+         HTML
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         02 / STYLING
+        </small>
+        <h3>
+         CSS
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         03 / SCRIPTING
+        </small>
+        <h3>
+         JavaScript
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         04 / FRAMEWORK
+        </small>
+        <h3>
+         Bootstrap
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         05 / LIBRARY
+        </small>
+        <h3>
+         React
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         06 / LANGUAGE
+        </small>
+        <h3>
+         Python
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         07 / VERSION CONTROL
+        </small>
+        <h3>
+         Git
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         08 / REPOSITORY
+        </small>
+        <h3>
+         GitHub
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         09 / DESIGN
+        </small>
+        <h3>
+         Figma
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         10 / WEB DESIGN
+        </small>
+        <h3>
+         Framer
+        </h3>
+       </div>
+       <div class="skill reveal">
+        <small>
+         11 / DIGITAL LITERACY
+        </small>
+        <h3>
+         ICDL
+        </h3>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="section" id="work">
+     <div class="container">
+      <div class="work-head reveal">
+       <div>
+        <div class="eyebrow">
+         SELECTED WORK
+        </div>
+        <h2 class="heading">
+         Ideas into
+         <br/>
+         <em>
+          experiences.
+         </em>
+        </h2>
+        <p class="desc">
+         A selection of hands-on projects showcasing my front-end development practice, problem-solving and growing JavaScript skills.
+        </p>
+       </div>
+       <div class="work-count">
+        PORTFOLIO / 2026
+       </div>
+      </div>
+      <div class="work-grid">
+       <a class="work-card reveal" href="https://marjan-quraishi.github.io/Keyboard-/" target="_blank" rel="noopener noreferrer" aria-label="View Virtual Keyboard project">
+        <div class="work-art art-a"><div class="browser"><div class="browser-dots"><i></i><i></i><i></i></div><div class="mock-title">Virtual Keyboard</div><div class="mock-line"></div><div class="mock-line short"></div><div class="mock-image"></div></div></div>
+        <div class="project-meta"><div><h3>Virtual Keyboard</h3><p>INTERACTIVE WEB APP · JAVASCRIPT</p></div><span class="arrow">↗</span></div>
+       </a>
+       <a class="work-card reveal" href="https://marjan-quraishi.github.io/Calculator/" target="_blank" rel="noopener noreferrer" aria-label="View Calculator project">
+        <div class="work-art art-b"><div class="browser"><div class="browser-dots"><i></i><i></i><i></i></div><div class="mock-title">Calculator</div><div class="mock-image"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div>
+        <div class="project-meta"><div><h3>Calculator</h3><p>FRONT-END DEVELOPMENT · JAVASCRIPT</p></div><span class="arrow">↗</span></div>
+       </a>
+       <a class="work-card reveal" href="https://marjan-quraishi.github.io/Library/" target="_blank" rel="noopener noreferrer" aria-label="View Library project">
+        <div class="work-art art-c"><div class="browser"><div class="browser-dots"><i></i><i></i><i></i></div><div class="mock-title">Library Management</div><div class="mock-line"></div><div class="mock-image"></div><div class="mock-line short"></div></div></div>
+        <div class="project-meta"><div><h3>Library Management</h3><p>WEB APPLICATION · FRONT-END</p></div><span class="arrow">↗</span></div>
+       </a>
+       <a class="work-card reveal" href="https://marjan-quraishi.github.io/Pure-JavaScript-CRUD-Operations-with-Html/" target="_blank" rel="noopener noreferrer" aria-label="View JavaScript CRUD project">
+        <div class="work-art art-d"><div class="browser"><div class="browser-dots"><i></i><i></i><i></i></div><div class="mock-title">JavaScript CRUD</div><div class="mock-image"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div>
+        <div class="project-meta"><div><h3>JavaScript CRUD</h3><p>HTML · CSS · PURE JAVASCRIPT</p></div><span class="arrow">↗</span></div>
+       </a>
+      </div>      </div>
+     </div>
+    </section>
+    <section class="section journey" id="journey">
+     <div class="container">
+      <div class="reveal">
+       <div class="eyebrow">
+        MY LEARNING JOURNEY
+       </div>
+       <h2 class="heading">
+        Education &amp;
+        <br/>
+        <em>
+         growth.
+        </em>
+       </h2>
+       <p class="desc">
+        Every learning experience is another step toward becoming a better creator and developer.
+       </p>
+      </div>
+      <div class="timeline">
+       <div class="timeline-item reveal">
+        <div class="timeline-dot">
+        </div>
+        <div class="timeline-card">
+         <small>
+          01 &middot; CURRENT STUDY
+         </small>
+         <h3>
+          University of the People
+         </h3>
+         <p>
+          Computer Science &mdash; Current Student
+         </p>
+        </div>
+       </div>
+       <div class="timeline-item reveal">
+        <div class="timeline-dot">
+        </div>
+        <div class="timeline-card">
+         <small>
+          02 &middot; EDUCATION
+         </small>
+         <h3>
+          CTI
+         </h3>
+         <p>
+          Student &mdash; Continuing my learning journey
+         </p>
+        </div>
+       </div>
+       <div class="timeline-item reveal">
+        <div class="timeline-dot">
+        </div>
+        <div class="timeline-card">
+         <small>
+          03 &middot; COMPLETED
+         </small>
+         <h3>
+          ICDL Certification
+         </h3>
+         <p>
+          Completed &mdash; Digital literacy and computer skills
+         </p>
+        </div>
+       </div>
+       <div class="timeline-item reveal">
+        <div class="timeline-dot">
+        </div>
+        <div class="timeline-card">
+         <small>
+          04 &middot; COMPLETED
+         </small>
+         <h3>
+          Coding Course
+         </h3>
+         <p>
+          Completed &mdash; Programming and web development fundamentals
+         </p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="contact" id="contact">
+     <div class="container reveal">
+      <div class="eyebrow">
+       HAVE A PROJECT IN MIND?
+      </div>
+      <h2>
+       Let's create
+       <br/>
+       <em>
+        something beautiful.
+       </em>
+      </h2>
+      <p>
+       Have an idea, collaboration or opportunity? I'd love to hear from you. Let's start a conversation.
+      </p>
+      <a class="email" href="mailto:your.email@example.com">
+       marjanqurishi881@gmail.com 
+      </a>
+     </div>
+    </section>
+   </main>
+   <footer>
+    <div class="container footer-row">
+     <p>
+      
+      <span id="year">
+      </span>
+      Marjan Qureshi. Crafted with intention.
+     </p>
+     <div class="socials">
+      <a href="#" rel="noreferrer" target="_blank">
+       https://www.linkedin.com/in/marjan-quraishi-41ba92452 
+      </a>
+      <a href="#" rel="noreferrer" target="_blank">
+       https://x.com/marjanquriashi?s=11
+      </a>
+      <a href="#" rel="noreferrer" target="_blank">
+       https://www.instagram.com/mar_jan003?knvt=MWl4MmYwMXR6cXFoYw%3D%3D&utm_source=qr 
+      </a>
+     </div>
+     <p>
+      DESIGNED WITH ♡
+     </p>
+    </div>
+   </footer>
+  </div>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
+
